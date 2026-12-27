@@ -33,6 +33,10 @@ flowchart LR
 
 ## 🚀 Getting Started
 
+### Run the whole application (recommended)
+
+The quickest way to try LudeLingo is the Docker Compose setup in the [LudeLingo](https://github.com/MikolajMal/LudeLingo) repository. It builds the frontend, the API and the database and starts them with one command, so nothing else needs to be installed.
+
 **Prerequisites:** [Docker](https://www.docker.com/products/docker-desktop/) with Docker Compose and [Git](https://git-scm.com/). Nothing else needs to be installed: no .NET, Node.js or SQL Server.
 
 **1. Clone the repository**
